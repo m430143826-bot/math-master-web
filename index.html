@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Math Master | رياضيات العاشر</title>
+<title>Math Master | كتاب عاشر</title>
 <style>
-*{box-sizing:border-box;font-family:Tahoma}
+_{box-sizing:border-box;font-family:Tahoma}
 body{margin:0;background:#f8fafc;color:#1e293b}
 .hero{background:linear-gradient(135deg,#6366f1,#a855f7,#ec4899);color:#fff;padding:35px 16px 55px;text-align:center;border-radius:0 0 30px 30px}
 .hero h1{font-size:38px;margin:0}
@@ -21,73 +21,108 @@ body{margin:0;background:#f8fafc;color:#1e293b}
 .lesson{border:1px solid #e5e7eb;border-radius:16px;padding:15px;margin-bottom:12px}
 .rule{background:#fef3c7;border-right:4px solid #f59e0b;padding:12px;border-radius:10px;font-weight:700}
 .ex{background:#ecfdf5;border-right:4px solid #10b981;padding:12px;border-radius:10px;margin-top:10px}
+.try{background:#eef2ff;padding:12px;border-radius:10px;margin-top:10px}
 input,select{width:100%;padding:13px;border:1px solid #e5e7eb;border-radius:12px;margin:6px 0;font-size:16px}
 .btn{width:100%;background:#111827;color:#fff;border:0;padding:14px;border-radius:14px;font-weight:900;font-size:17px;cursor:pointer}
 .btn2{background:#7c3aed}
-.hidden{display:none}
+.hidden{display:none!important}
 .progress{height:8px;background:#e5e7eb;border-radius:20px;overflow:hidden}
 .progress div{height:100%;background:linear-gradient(90deg,#6366f1,#ec4899);width:0%}
 .chip{display:inline-block;background:#f1f5f9;padding:5px 10px;border-radius:20px;font-size:13px;margin:3px}
+.qbox label{display:block;margin:4px 0}
 </style>
 </head>
 <body>
-<div class="hero"><h1>🧮 Math Master</h1><p>رياضيات الصف العاشر - شرح كامل، أمثلة، أدوات واختبار</p><p>✨ إعداد محمد الأسطل | غزة</p></div>
-<div class="stats"><div class="stat"><b>6</b>وحدات</div><div class="stat"><b>25+</b>مثال</div><div class="stat"><b>10</b>سؤال</div></div>
+<div class="hero"><h1>🧮 Math Master</h1><p>رياضيات الصف العاشر - بنفس ترتيب كتاب الوزارة بالزبط</p><p>✨ إعداد محمد الأسطل | غزة</p></div>
+<div class="stats"><div class="stat"><b>6</b>وحدات</div><div class="stat"><b>28</b>درس</div><div class="stat"><b>12</b>سؤال</div></div>
 <div class="tabs">
-<button onclick="show('home',this)" class="active">🏠 الرئيسية</button>
-<button onclick="show('u1',this)">📘 1 المصفوفات</button>
-<button onclick="show('u2',this)">📗 2 الاقترانات</button>
-<button onclick="show('u3',this)">📐 3 المثلثية</button>
-<button onclick="show('u4',this)">🔢 4 الأسس</button>
-<button onclick="show('u5',this)">🎲 5 الاحتمالات</button>
-<button onclick="show('u6',this)">🔄 6 التحويلات</button>
-<button onclick="show('tools',this)">🛠️ أدوات</button>
-<button onclick="show('quiz',this)">🏆 اختبار</button>
+<button type="button" data-page="home" class="active">🏠 الرئيسية</button>
+<button type="button" data-page="u1">1️⃣ المنطق</button>
+<button type="button" data-page="u2">2️⃣ الاقترانات</button>
+<button type="button" data-page="u3">3️⃣ الدائرة</button>
+<button type="button" data-page="u4">4️⃣ المثلثية</button>
+<button type="button" data-page="u5">5️⃣ المصفوفات</button>
+<button type="button" data-page="u6">6️⃣ طرق العد</button>
+<button type="button" data-page="tools">🛠️ تجريبي</button>
+<button type="button" data-page="quiz">🏆 اختبار</button>
 </div>
 <div class="wrap">
-<div id="home">
-<div class="card"><h2>أهلاً فيك 👋</h2><p>كل وحدة فيها شرح + قاعدة + مثال محلول خطوة خطوة.</p><div class="progress"><div id="bar"></div></div><p id="progTxt">تقدمك: 0%</p></div>
-<div class="card"><h2>اختار وحدة وابدأ 🔥</h2><p><span class="chip">📘 المصفوفات</span><span class="chip">📗 الاقترانات</span><span class="chip">📐 المثلثية</span><span class="chip">🔢 الأسس</span><span class="chip">🎲 الاحتمال</span><span class="chip">🔄 التحويلات</span></p><button class="btn btn2" onclick="show('u1',document.querySelectorAll('.tabs button')[1])">ابدأ من الوحدة الأولى 🚀</button></div>
+<div id="home" class="page">
+<div class="card"><h2>أهلاً فيك 👋</h2><p>الموقع مرتب زي كتاب الوزارة بالزبط، من الوحدة 1 للوحدة 6. كل درس فيه شرح + قاعدة + مثال محلول + جرب بنفسك + سؤال.</p><div class="progress"><div id="bar"></div></div><p id="progTxt">تقدمك: 0%</p></div>
+<div class="card"><h2>ترتيب الكتاب 🔥</h2><p><span class="chip">1 المنطق الرياضي</span><span class="chip">2 الاقترانات ورسومها</span><span class="chip">3 الدائرة</span><span class="chip">4 الاقترانات المثلثية</span><span class="chip">5 المصفوفات</span><span class="chip">6 طرق العد وذات الحدين</span></p><button class="btn btn2" type="button" data-goto="u1">ابدأ من الوحدة الأولى 🚀</button></div>
 </div>
-<div id="u1" class="hidden"><div class="card"><h2>📘 الوحدة 1: المصفوفات</h2>
-<div class="lesson"><h3>1- شو هي المصفوفة؟</h3><p>جدول أرقام بصفوف وأعمدة. 2×2 يعني صفين وعمودين.</p><div class="rule">الجمع: بنجمع كل عنصر مع اللي بنفس مكانه، ولازم نفس الرتبة</div><div class="ex"><b>مثال:</b> [1 2]+[5 6]=[6 8] - [3 4]+[7 8]=[10 12] - لأن 1+5=6 ، 2+6=8 ، 3+7=10 ، 4+8=12</div></div>
-<div class="lesson"><h3>2- ضرب المصفوفات</h3><div class="rule">صف × عمود: الأول×الأول + الثاني×الثاني</div><div class="ex"><b>مثال:</b> [1 2]×[5]=[19] لأن 1×5+2×7=19 - [3 4]×[7]=[43] لأن 3×5+4×7=43</div></div>
-<div class="lesson"><h3>3- المحدد</h3><div class="rule">محدد [a b / c d] = a×d - b×c</div><div class="ex"><b>مثال:</b> محدد [2 1 / 3 4] = 2×4-1×3=8-3=5</div></div>
-<button class="btn" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u2" class="hidden"><div class="card"><h2>📗 الوحدة 2: الاقترانات</h2>
-<div class="lesson"><h3>يعني شو اقتران؟</h3><p>كل س لها صورة واحدة بس.</p><div class="rule">ق(س)=2س+3 ، ق(2)=2×2+3=7</div><div class="ex"><b>مثال:</b> ق(س)=س²-1 - ق(3)=9-1=8 - ق(-1)=1-1=0 - ق(0)=-1</div></div>
-<div class="lesson"><h3>خطي وتربيعي</h3><p><b>خطي:</b> ق(س)=أ س+ب ، رسمه خط مستقيم.<br><b>تربيعي:</b> ق(س)=س² ، رسمه U.</p><div class="ex"><b>مثال:</b> ق(س)=3س-2 ، الميل=3 ، المقطع=-2</div></div>
-<button class="btn" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u3" class="hidden"><div class="card"><h2>📐 الوحدة 3: المثلثية</h2>
-<div class="lesson"><h3>جا ، جتا ، ظا</h3><div class="rule">جا=مقابل/وتر | جتا=مجاور/وتر | ظا=مقابل/مجاور</div><div class="ex"><b>مثال:</b> مقابل=3 مجاور=4 وتر=5 - جا=3/5=0.6 ، جتا=4/5=0.8 ، ظا=3/4=0.75</div></div>
-<div class="lesson"><h3>زوايا لازم تحفظها 🔥</h3><p>جا30=1/2 ، جا45=√2/2 ، جا60=√3/2 - جتا30=√3/2 ، جتا45=√2/2 ، جتا60=1/2 - ظا45=1 ، ظا30=1/√3</p></div>
-<button class="btn" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u4" class="hidden"><div class="card"><h2>🔢 الوحدة 4: الأسس واللوغاريتمات</h2>
-<div class="lesson"><h3>قوانين الأسس</h3><div class="rule">أ^m × أ^n = أ^(م+ن) | أ^m ÷ أ^n = أ^(م-ن) | (أ^m)^n = أ^(م×ن)</div><div class="ex"><b>مثال:</b> 2³×2²=2⁵=32 - 5⁴÷5²=5²=25 - (3²)³=3⁶=729</div></div>
-<div class="lesson"><h3>اللوغاريتم</h3><p>عكس الأس: 2³=8 فإن لو 8 للأساس 2 = 3</p><div class="ex"><b>حل:</b> 2^س=16 ، 16=2⁴ ، اذن س=4</div></div>
-<button class="btn" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u5" class="hidden"><div class="card"><h2>🎲 الوحدة 5: العد والاحتمالات</h2>
-<div class="lesson"><h3>مبدأ العد</h3><div class="rule">عدد الطرق = اضرب الاختيارات ببعض</div><div class="ex"><b>مثال:</b> 3 قمصان × 2 بنطلون = 6 طرق - عدد من رقمين من 1,2,3 مع تكرار = 3×3=9</div></div>
-<div class="lesson"><h3>الاحتمال</h3><div class="rule">الاحتمال = المطلوب ÷ الكل</div><div class="ex"><b>مثال:</b> نرد، احتمال زوجي = 3/6=1/2 - احتمال 6 = 1/6 - احتمال أكبر من 4 = 2/6=1/3</div></div>
-<button class="btn" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u6" class="hidden"><div class="card"><h2>🔄 الوحدة 6: التحويلات</h2>
-<div class="lesson"><h3>الانسحاب</h3><div class="rule">انسحاب (س+أ ، ص+ب): بننقل النقطة</div><div class="ex"><b>مثال:</b> (2,5) انسحاب (+3,-2) تصير (5,3) لأن 2+3=5 ، 5-2=3</div></div>
-<div class="lesson"><h3>الانعكاس</h3><div class="rule">انعكاس سينات: (س،ص) تصير (س،-ص) | صادات: (س،ص) تصير (-س،ص)</div><div class="ex"><b>مثال:</b> (4,3) - سينات: (4,-3) - صادات: (-4,3)</div></div>
-<button class="btn" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="tools" class="hidden"><div class="card"><h2>🛠️ أدوات</h2><h3>آلة التحويلات</h3><input id="x" type="number" placeholder="س مثل 2"><input id="y" type="number" placeholder="ص مثل 5"><select id="type"><option value="tx">انسحاب +3 , -2</option><option value="rx">انعكاس سينات</option><option value="ry">انعكاس صادات</option></select><button class="btn btn2" onclick="calc()">احسب ✨</button><p id="res" style="font-weight:800"></p><h3>حل معادلة أ س + ب = 0</h3><input id="a" type="number" placeholder="أ"><input id="b" type="number" placeholder="ب"><button class="btn btn2" onclick="solve()">حل 🔍</button><p id="res2" style="font-weight:800"></p></div></div>
-<div id="quiz" class="hidden"><div class="card"><h2>🏆 الاختبار - 10 أسئلة</h2><div id="qbox"></div><button class="btn btn2" onclick="checkQuiz()">اعرف نتيجتك 🏆</button><p id="score" style="font-weight:900;font-size:20px"></p></div></div>
+<div id="u1" class="page hidden"><div class="card"><h2>الوحدة 1: المنطق الرياضي</h2>
+<div class="lesson"><h3>الدرس 1: العبارة الرياضية ونفيها</h3><p><b>الشرح:</b> العبارة الرياضية جملة إما صح أو خطأ، مش الاثنين. نفيها بعكس قيمتها. بنرمز للعبارة بـ (ع) ونفيها بـ (~ع)</p><div class="rule">ع صح ← ~ع خطأ | ع خطأ ← ~ع صح</div><div class="ex"><b>مثال محلول:</b> ع: 2+2=4 (صح) - نفيها: 2+2 لا يساوي 4 (خطأ)</div><div class="try"><b>جرب بنفسك:</b> شو نفي العبارة: 5 أكبر من 3 ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">اعرض الجواب</button> <span style="display:none">الجواب: 5 ليس أكبر من 3</span></div></div>
+<div class="lesson"><h3>الدرس 2: جداول الصواب وأدوات الربط</h3><p><b>الشرح:</b> بنربط عبارتين بـ (و) أو (أو) وبنعمل جدول صواب لكل الحالات.</p><div class="rule">و (∧): صح فقط اذا الاثنين صح | أو (∨): خطأ فقط اذا الاثنين خطأ</div><div class="ex"><b>مثال:</b> ع صح و ق صح = صح - ع صح و ق خطأ = خطأ - ع خطأ أو ق صح = صح</div><div class="try"><b>جرب بنفسك:</b> ع خطأ و ق خطأ = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">اعرض الجواب</button> <span style="display:none">الجواب: خطأ</span></div></div>
+<div class="lesson"><h3>الدرس 3: أدوات الربط الشرطية</h3><p><b>الشرح:</b> اذا ... فإن ... (→) خطأ فقط اذا المقدم صح والتالي خطأ. اذا وفقط اذا (↔) صح اذا الاثنين زي بعض.</p><div class="ex"><b>مثال:</b> اذا نجحت فسأحتفل - خطأ بس اذا نجحت وما احتفلت</div><div class="try"><b>جرب بنفسك:</b> اذا ع صح و ق خطأ، ع→ق = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">اعرض الجواب</button> <span style="display:none">الجواب: خطأ</span></div></div>
+<div class="lesson"><h3>الدرس 4: العبارات المتكافئة</h3><p><b>الشرح:</b> عبارتين متكافئتين اذا لهم نفس جدول الصواب دايماً.</p><div class="rule">~(ع∧ق) تكافئ ~ع ∨ ~ق | ~(ع∨ق) تكافئ ~ع ∧ ~ق</div><div class="ex"><b>مثال:</b> نفي (نجحت و احتفلت) = ما نجحت أو ما احتفلت</div><div class="try"><b>سؤال:</b> نفي (درست أو نجحت) = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">اعرض الجواب</button> <span style="display:none">الجواب: ما درست و ما نجحت</span></div></div>
+<button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
+<div id="u2" class="page hidden"><div class="card"><h2>الوحدة 2: الاقترانات ورسومها</h2>
+<div class="lesson"><h3>الدرس 1: الانسحاب</h3><p><b>الشرح:</b> بننقل الشكل كله. انسحاب (س+أ ، ص+ب): أ لليمين اذا موجب، ب لفوق اذا موجب.</p><div class="rule">انسحاب (س+أ ، ص+ب)</div><div class="ex"><b>مثال:</b> (2,5) انسحاب (+3,-2) تصير (5,3) لأن 2+3=5 ، 5-2=3</div><div class="try"><b>جرب:</b> (1,1) انسحاب (+2,+2) = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">(3,3)</span></div></div>
+<div class="lesson"><h3>الدرس 2: الانعكاس</h3><p><b>الشرح:</b> بنعكس الشكل زي المراية.</p><div class="rule">سينات: (س،ص) تصير (س،-ص) | صادات: (س،ص) تصير (-س،ص)</div><div class="ex"><b>مثال:</b> (4,3) - سينات: (4,-3) - صادات: (-4,3)</div><div class="try"><b>جرب:</b> (2,-5) انعكاس سينات = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">(2,5)</span></div></div>
+<div class="lesson"><h3>الدرس 3: إشارة الاقتران</h3><p><b>الشرح:</b> متى ق(س) موجب ومتى سالب. بنحل ق(س)=0 وبنفحص بين الجذور.</p><div class="ex"><b>مثال:</b> ق(س)=س-2 صفره 2، قبل 2 سالب، بعد 2 موجب.</div><div class="try"><b>جرب:</b> ق(س)=س+1 صفره ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">س=-1</span></div></div>
+<div class="lesson"><h3>الدرس 4: حل المتباينات</h3><p><b>الشرح:</b> زي المعادلة بس اذا ضربنا أو قسمنا على سالب بنعكس الإشارة.</p><div class="ex"><b>مثال:</b> 2س+1 أكبر من 5 - 2س أكبر من 4 - س أكبر من 2</div><div class="try"><b>جرب:</b> س+3 أكبر من 7 ، س = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">س أكبر من 4</span></div></div>
+<div class="lesson"><h3>الدرس 5: متعددة القاعدة</h3><p><b>الشرح:</b> كل قاعدة على فترة. بنعوض حسب الفترة.</p><div class="ex"><b>مثال:</b> ق(س)=س+1 اذا س أصغر من 0، و 2س اذا س أكبر أو يساوي 0 - ق(-1)=0 ، ق(2)=4</div><div class="try"><b>جرب:</b> ق(0) = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">0</span></div></div>
+<div class="lesson"><h3>الدرس 6: القيمة المطلقة</h3><p><b>الشرح:</b> المسافة عن الصفر، دايماً موجب. رسمه V.</p><div class="rule">|س| = س اذا س موجب، -س اذا س سالب</div><div class="ex"><b>مثال:</b> |-5|=5 ، |3|=3</div><div class="try"><b>جرب:</b> | -8 | = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">8</span></div></div>
+<div class="lesson"><h3>الدرس 7: أكبر عدد صحيح</h3><p><b>الشرح:</b> [س] أكبر عدد صحيح أقل أو يساوي س.</p><div class="ex"><b>مثال:</b> [2.7]=2 ، [-1.2]=-2 ، [5]=5</div><div class="try"><b>جرب:</b> [3.9] = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">3</span></div></div>
+<div class="lesson"><h3>الدرس 8: الأسي</h3><p><b>الشرح:</b> ق(س)=أ^س، يمر بـ (0,1). اذا أ أكبر من 1 بيزيد.</p><div class="ex"><b>مثال:</b> 2^س: ق(0)=1 ، ق(1)=2 ، ق(2)=4</div><div class="try"><b>جرب:</b> 2^3 = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">8</span></div></div>
+<div class="lesson"><h3>الدرس 9: اللوغاريتمي</h3><p><b>الشرح:</b> عكس الأسي. ق(س)=لو س. يمر بـ (1,0)</p><div class="ex"><b>مثال:</b> لو 100 للأساس 10 = 2 لأن 10²=100</div><div class="try"><b>جرب:</b> لو 8 للأساس 2 = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">3 لأن 2³=8</span></div></div>
+<button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
+<div id="u3" class="page hidden"><div class="card"><h2>الوحدة 3: الدائرة</h2>
+<div class="lesson"><h3>الدرس 1: الدائرة</h3><p><b>الشرح:</b> كل النقاط اللي بعدها عن المركز ثابت = نصف القطر.</p><div class="rule">(س-أ)² + (ص-ب)² = نق²</div><div class="ex"><b>مثال:</b> مركز (0,0) ونق=5: س²+ص²=25</div><div class="try"><b>جرب:</b> مركز (0,0) نق=3، المعادلة ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">س²+ص²=9</span></div></div>
+<div class="lesson"><h3>الدرس 2: الزوايا المركزية والمحيطية</h3><p><b>الشرح:</b> المركزية رأسها المركز. المحيطية رأسها على الدائرة.</p><div class="rule">المركزية = القوس | المحيطية = نص المركزية على نفس القوس</div><div class="ex"><b>مثال:</b> مركزية 80، المحيطية على نفس القوس = 40</div><div class="try"><b>جرب:</b> مركزية 100، المحيطية = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">50</span></div></div>
+<div class="lesson"><h3>الدرس 3: الشكل الرباعي الدائري</h3><p><b>الشرح:</b> أربع نقاط على دائرة.</p><div class="rule">كل زاويتين متقابلتين مجموعهم 180</div><div class="ex"><b>مثال:</b> اذا زاوية = 70، المقابلة لها = 110 لأن 70+110=180</div><div class="try"><b>جرب:</b> زاوية 90، المقابلة ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">90</span></div></div>
+<button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
+<div id="u4" class="page hidden"><div class="card"><h2>الوحدة 4: الاقترانات المثلثية</h2>
+<div class="lesson"><h3>الدرس 1: الزاوية في الوضع القياسي</h3><p><b>الشرح:</b> رأسها نقطة الأصل، ضلعها الابتدائي محور السينات الموجب، والنهائي بيدور عكس عقارب الساعة للموجب.</p><div class="ex"><b>مثال:</b> زاوية 90 ضلعها النهائي على محور الصادات الموجب</div></div>
+<div class="lesson"><h3>الدرس 2: قياس الزوايا</h3><p><b>الشرح:</b> بالدرجات وبالراديان.</p><div class="rule">180 درجة = π راديان | 90 = π/2 | 60 = π/3</div><div class="ex"><b>مثال:</b> 180 درجة = π راديان</div><div class="try"><b>جرب:</b> 90 درجة = ؟ راديان <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">π/2</span></div></div>
+<div class="lesson"><h3>الدرس 3: الاقترانات المثلثية</h3><p><b>الشرح:</b> في المثلث القائم.</p><div class="rule">جا=مقابل/وتر | جتا=مجاور/وتر | ظا=مقابل/مجاور</div><div class="ex"><b>مثال:</b> مقابل=3 مجاور=4 وتر=5 - جا=3/5 ، جتا=4/5 ، ظا=3/4 - جا30=1/2 ، جا60=√3/2</div><div class="try"><b>جرب:</b> جا 45 = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">√2/2</span></div></div>
+<div class="lesson"><h3>الدرس 4: تمثيلها بيانياً</h3><p><b>الشرح:</b> جا وجتا موجة بين -1 و 1، دورتهم 360 درجة. ظا دورته 180.</p><div class="ex"><b>مثال:</b> جا 0 = 0 ، جا 90 = 1 ، جا 180 = 0 ، جا 270 = -1</div></div>
+<div class="lesson"><h3>الدرس 5: المتطابقات والمعادلات</h3><div class="rule">جا²+جتا²=1 | ظا=جا/جتا</div><div class="ex"><b>مثال:</b> جا=3/5 فإن جتا=4/5 - حل جا س=1/2 فإن س=30 أو 150</div><div class="try"><b>جرب:</b> اذا جا س=0، س = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">0 أو 180</span></div></div>
+<button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
+<div id="u5" class="page hidden"><div class="card"><h2>الوحدة 5: المصفوفات</h2>
+<div class="lesson"><h3>الدرس 1: المصفوفة</h3><p><b>الشرح:</b> جدول أرقام بصفوف وأعمدة. رتبة 2×2 يعني صفين وعمودين.</p><div class="ex"><b>مثال:</b> [1 2 / 3 4] رتبتها 2×2، العنصر في الصف 1 والعمود 2 هو 2</div></div>
+<div class="lesson"><h3>الدرس 2: العمليات على المصفوفات</h3><div class="rule">الجمع والطرح: كل عنصر مع اللي بنفس مكانه، ولازم نفس الرتبة. الضرب في عدد: بنضرب كل عنصر فيه.</div><div class="ex"><b>مثال:</b> [1 2]+[5 6]=[6 8] - [3 4]+[7 8]=[10 12] - 2×[1 2]=[2 4]</div><div class="try"><b>جرب:</b> [2 0]+[1 1] = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">[3 1]</span></div></div>
+<div class="lesson"><h3>الدرس 3: ضرب المصفوفات</h3><div class="rule">صف × عمود. لازم عدد أعمدة الأولى = عدد صفوف الثانية.</div><div class="ex"><b>مثال:</b> [1 2]×[5]=[19] لأن 1×5+2×7=19 - [3 4]×[7]=[43]</div><div class="try"><b>جرب:</b> [1 0]×[2]= ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">[2]</span></div></div>
+<div class="lesson"><h3>الدرس 4: النظير الضربي رتبة 2</h3><p><b>الشرح:</b> زي المعكوس، المصفوفة × نظيرها = مصفوفة الوحدة.</p><div class="rule">[a b / c d] نظيرها = 1/(أد-ب ج) × [d -b / -c a]، ولازم المحدد مش صفر</div><div class="ex"><b>مثال:</b> [2 1 / 3 4] محددها=5، نظيرها=1/5 × [4 -1 / -3 2]</div></div>
+<div class="lesson"><h3>الدرس 5: كريمر</h3><p><b>الشرح:</b> لحل نظام معادلتين بالمحددات.</p><div class="rule">س = محدد س ÷ محدد المعاملات، ص = محدد ص ÷ محدد المعاملات</div><div class="ex"><b>مثال:</b> 2س+ص=5 ، س+ص=3 - بالطرح س=2 ، ص=1</div><div class="try"><b>جرب:</b> س+ص=5 ، س-ص=1 ، س = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">س=3 ، ص=2</span></div></div>
+<button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
+<div id="u6" class="page hidden"><div class="card"><h2>الوحدة 6: طرق العد وذات الحدين</h2>
+<div class="lesson"><h3>الدرس 1: مبدأ العد</h3><div class="rule">عدد الطرق = اضرب الاختيارات</div><div class="ex"><b>مثال:</b> 3 قمصان × 2 بنطلون = 6 - عدد من رقمين من 1,2,3 مع تكرار = 3×3=9</div><div class="try"><b>جرب:</b> 2 قبعة × 3 قميص = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">6</span></div></div>
+<div class="lesson"><h3>الدرس 2: التباديل</h3><div class="rule">الترتيب مهم. ل(ن،ر)=ن! ÷ (ن-ر)!</div><div class="ex"><b>مثال:</b> ترتيب 3 من 5 = 5×4×3=60</div><div class="try"><b>جرب:</b> ل(4,2) = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">12</span></div></div>
+<div class="lesson"><h3>الدرس 3: التوافيق</h3><div class="rule">الترتيب مش مهم. ق(ن،ر)=ن! ÷ (ر!×(ن-ر)!)</div><div class="ex"><b>مثال:</b> اختيار 2 من 4 = 6</div><div class="try"><b>جرب:</b> ق(5,2) = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">10</span></div></div>
+<div class="lesson"><h3>الدرس 4: ذات الحدين</h3><p><b>الشرح:</b> فك القوس المرفوع لقوة.</p><div class="rule">(أ+ب)²=أ²+2أب+ب² | (أ+ب)³=أ³+3أ²ب+3أب²+ب³</div><div class="ex"><b>مثال:</b> (س+2)²=س²+4س+4</div><div class="try"><b>جرب:</b> (س+1)² = ؟ <button type="button" onclick="this.parentElement.querySelector('span').style.display='inline';this.style.display='none'">الجواب</button> <span style="display:none">س²+2س+1</span></div></div>
+<button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
+<div id="tools" class="page hidden"><div class="card"><h2>🛠️ تجريبي - جرب بنفسك</h2><h3>1- آلة التحويلات</h3><input id="x" type="number" placeholder="س مثل 2"><input id="y" type="number" placeholder="ص مثل 5"><select id="type"><option value="tx">انسحاب +3, -2</option><option value="rx">انعكاس سينات</option><option value="ry">انعكاس صادات</option></select><button class="btn btn2" type="button" id="calcBtn">احسب ✨</button><p id="res" style="font-weight:800"></p><h3>2- حل معادلة أ س + ب = 0</h3><input id="a" type="number" placeholder="أ"><input id="b" type="number" placeholder="ب"><button class="btn btn2" type="button" id="solveBtn">حل 🔍</button><p id="res2" style="font-weight:800"></p><h3>3- محدد مصفوفة 2×2</h3><input id="m1" type="number" placeholder="a"><input id="m2" type="number" placeholder="b"><input id="m3" type="number" placeholder="c"><input id="m4" type="number" placeholder="d"><button class="btn btn2" type="button" id="detBtn">احسب المحدد</button><p id="res3" style="font-weight:800"></p><h3>4- جدول الصواب التجريبي</h3><select id="logic"><option value="and">و (∧)</option><option value="or">أو (∨)</option><option value="imp">اذا فإن (→)</option></select><button class="btn btn2" type="button" id="logicBtn">اعرض الجدول</button><p id="res4" style="font-weight:800;white-space:pre-line"></p></div></div>
+<div id="quiz" class="page hidden"><div class="card"><h2>🏆 اختبارات - اختر الوحدة</h2><select id="quizSel"><option value="all">كل الوحدات - 12 سؤال</option><option value="u1">الوحدة 1 المنطق</option><option value="u2">الوحدة 2 الاقترانات</option><option value="u3">الوحدة 3 الدائرة</option><option value="u4">الوحدة 4 المثلثية</option><option value="u5">الوحدة 5 المصفوفات</option><option value="u6">الوحدة 6 طرق العد</option></select><button class="btn btn2" type="button" id="loadQuiz">ابدأ الاختبار</button><div id="qbox" class="qbox"></div><button class="btn btn2" type="button" id="quizBtn">اعرف نتيجتك 🏆</button><p id="score" style="font-weight:900;font-size:20px"></p><p id="review" style="white-space:pre-line"></p></div></div>
 </div>
 <p style="text-align:center;opacity:.6">Math Master © محمد الأسطل - 2026</p>
 <script>
-let prog=0;
-function show(id,btn){document.querySelectorAll('.wrap > div').forEach(d=>d.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+var prog=0;
+function showPage(id,btn){var pages=document.querySelectorAll('.page');for(var i=0;i<pages.length;i++){pages[i].classList.add('hidden');}var cur=document.getElementById(id);if(cur)cur.classList.remove('hidden');var tabs=document.querySelectorAll('.tabs button');for(var j=0;j<tabs.length;j++){tabs[j].classList.remove('active');}if(btn)btn.classList.add('active');window.scrollTo(0,0);}
 function done(){prog=Math.min(100,prog+17);document.getElementById('bar').style.width=prog+'%';document.getElementById('progTxt').innerText='تقدمك: '+prog+'%';alert('عاش 🔥 كمل اللي بعدها');}
-function calc(){let x=+document.getElementById('x').value,y=+document.getElementById('y').value,t=document.getElementById('type').value;let r=t=='tx'?`(${x+3} , ${y-2}) - شرح: ${x}+3=${x+3} و ${y}-2=${y-2}`:t=='rx'?`(${x} , ${-y}) - عكسنا ص`:`(${-x} , ${y}) - عكسنا س`;document.getElementById('res').innerText='النقطة الجديدة: '+r;}
-function solve(){let a=+document.getElementById('a').value,b=+document.getElementById('b').value;if(!a)return http://document.getElementById('res2').innerText='أ لازم مش صفر';document.getElementById('res2').innerText=`س = ${-b}/${a} = ${-b/a} - انقل ${b} بصير -${b} وقسم على ${a}`;}
-const qs=[["محدد [2 1 / 3 4] = ؟","5","8","6","0"],["ق(س)=2س+3 ، ق(2)=؟","7","5","6","1"],["جا 30 = ؟","1/2","1","√3/2","0"],["2³ × 2² = ؟","32","16","64","1"],["(2,5) انسحاب +3,-2 = ؟","(5,3)","(2,3)","(5,5)","0"],["احتمال زوجي في نرد = ؟","1/2","1/3","1/6","1"],["انعكاس (4,3) في السينات = ؟","(4,-3)","(-4,3)","(4,3)","2"],["3 قمصان × 2 بنطلون = ؟","6","5","4","1"],["2^س=16 ، س=؟","4","3","5","2"],["ظا = ؟","مقابل/مجاور","مقابل/وتر","مجاور/وتر","2"]];
-let qb=document.getElementById('qbox');
-http://qs.forEach((q,i)=>{qb.innerHTML+=`<div style="margin-bottom:14px"><b>${i+1}- ${q[0]}</b><br>${[1,2,3].map(j=>`<label style="display:block;margin:4px 0"><input type="radio" name="q${i}" value="${j==1?1:0}"> ${q[j]}</label>`).join('')}</div>`});
-function checkQuiz(){let s=0;for(let i=0;i<qs.length;i++){let v=document.querySelector(`input[name=q${i}]:checked`);if(v&&v.value=="1")s++;}document.getElementById('score').innerText=`نتيجتك ${s}/10 ${s>=8?'ممتاز 🔥🔥':s>=5?'كويس كمل 💪':'ارجع راجع الشرح 👆'}`;}
+var allQs={
+all:[["نفي العبارة (2+2=4) هو ؟","2+2 لا يساوي 4","2+2=5","2+2=4"],["انسحاب (2,5) +3,-2 = ؟","(5,3)","(2,3)","(5,5)"],["[2.7] = ؟","2","3","2.7"],["الدائرة مركز (0,0) نق 5 معادلتها ؟","س²+ص²=25","س+ص=5","س²+ص²=5"],["مركزية 80، المحيطية على نفس القوس ؟","40","80","160"],["جا 30 = ؟","1/2","1","√3/2"],["جا²+جتا² = ؟","1","0","2"],["محدد [2 1 / 3 4] = ؟","5","8","6"],["النظير الضربي موجود اذا المحدد ؟","مش صفر","صفر","1"],["تباديل 5,3 = ؟","60","15","10"],["توافيق اختيار 2 من 4 = ؟","6","12","4"],["(س+2)² = ؟","س²+4س+4","س²+4","س²+2س+4"]],
+u1:[["ع صح، ~ع = ؟","خطأ","صح","صح وخطأ"],["ع صح و ق خطأ، ع∧ق = ؟","خطأ","صح","نص"],["ع خطأ أو ق صح، ع∨ق = ؟","صح","خطأ","نص"]],
+u2:[["انسحاب (1,1) +2,+2 = ؟","(3,3)","(1,3)","(2,2)"],["انعكاس (4,3) صادات = ؟","(-4,3)","(4,-3)","(4,3)"],["| -8 | = ؟","8","-8","0"]],
+u3:[["مركز (0,0) نق 3، المعادلة ؟","س²+ص²=9","س+ص=3","س²+ص²=3"],["زاوية 70، المقابلة في الرباعي الدائري ؟","110","70","180"]],
+u4:[["جا 45 = ؟","√2/2","1/2","1"],["ظا = ؟","جا/جتا","جتا/جا","جا+جتا"]],
+u5:[["[1 2]+[5 6] = ؟","[6 8]","[5 6]","[1 2]"],["محدد [2 1 / 3 4] = ؟","5","8","6"]],
+u6:[["ل(4,2) = ؟","12","8","6"],["ق(5,2) = ؟","10","20","5"]]
+};
+var currentQs=allQs.all;
+function renderQuiz(){var qb=document.getElementById('qbox');qb.innerHTML='';for(var q=0;q<currentQs.length;q++){var html='<div style="margin-bottom:14px"><b>'+(q+1)+'- '+currentQs[q][0]+'</b><br>';html+='<label><input type="radio" name="q'+q+'" value="1"> '+currentQs[q][1]+'</label>';html+='<label><input type="radio" name="q'+q+'" value="0"> '+currentQs[q][2]+'</label>';html+='<label><input type="radio" name="q'+q+'" value="0"> '+currentQs[q][3]+'</label></div>';qb.innerHTML+=html;}document.getElementById('score').innerText='';document.getElementById('review').innerText='';}
+http://document.addEventListener('DOMContentLoaded',function(){
+var tabs=document.querySelectorAll('.tabs button');for(var i=0;i<tabs.length;i++){tabs[i].addEventListener('click',function(){showPage(this.getAttribute('data-page'),this);});}
+var gotoBtn=document.querySelector('[data-goto]');if(gotoBtn){gotoBtn.addEventListener('click',function(){var target=this.getAttribute('data-goto');var btn=document.querySelector('.tabs button[data-page="'+target+'"]');showPage(target,btn);});}
+document.getElementById('calcBtn').addEventListener('click',function(){var x=Number(document.getElementById('x').value);var y=Number(document.getElementById('y').value);var t=document.getElementById('type').value;var r="";if(t=='tx')r="("+(x+3)+", "+(y-2)+") - شرح: "+x+"+3="+(x+3)+" و "+y+"-2="+(y-2);if(t=='rx')r="("+x+", "+(-y)+") - عكسنا ص";if(t=='ry')r="("+(-x)+", "+y+") - عكسنا س";document.getElementById('res').innerText='النقطة الجديدة: '+r;});
+document.getElementById('solveBtn').addEventListener('click',function(){var a=Number(document.getElementById('a').value);var b=Number(document.getElementById('b').value);if(!a){document.getElementById('res2').innerText='أ لازم مش صفر';return;}document.getElementById('res2').innerText='س = '+(-b)+'/'+a+' = '+(-b/a);});
+document.getElementById('detBtn').addEventListener('click',function(){var a=Number(document.getElementById('m1').value);var b=Number(document.getElementById('m2').value);var c=Number(document.getElementById('m3').value);var d=Number(document.getElementById('m4').value);document.getElementById('res3').innerText='المحدد = '+a+'×'+d+' - '+b+'×'+c+' = '+(a_d-b*c);});
+document.getElementById('logicBtn').addEventListener('click',function(){var t=document.getElementById('logic').value;var txt='';if(t=='and')txt='صح و صح = صح\nصح و خطأ = خطأ\nخطأ و صح = خطأ\nخطأ و خطأ = خطأ';if(t=='or')txt='صح أو صح = صح\nصح أو خطأ = صح\nخطأ أو صح = صح\nخطأ أو خطأ = خطأ';if(t=='imp')txt='صح ← صح = صح\nصح ← خطأ = خطأ\nخطأ ← صح = صح\nخطأ ← خطأ = صح';document.getElementById('res4').innerText=txt;});
+document.getElementById('loadQuiz').addEventListener('click',function(){var sel=document.getElementById('quizSel').value;currentQs=allQs[sel];renderQuiz();});
+renderQuiz();
+document.getElementById('quizBtn').addEventListener('click',function(){var s=0;var rev='';for(var i=0;i<currentQs.length;i++){var v=document.querySelector('input[name="q'+i+'"]:checked');if(v&&v.value=="1"){s++;}else{rev+='سؤال '+(i+1)+': الجواب الصح '+currentQs[i][1]+'\n';}}document.getElementById('score').innerText='نتيجتك '+s+'/'+currentQs.length+' '+(s==currentQs.length?'ممتاز 🔥🔥':s>=currentQs.length/2?'كويس كمل 💪':'ارجع راجع الشرح 👆');document.getElementById('review').innerText=rev;});
+});
 </script>
 </body>
 </html>
