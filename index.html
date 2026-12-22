@@ -29,11 +29,10 @@ input[type=radio].tab{display:none}
 #t-home:checked ~ .wrap #home,#t-u1:checked ~ .wrap #u1,#t-u2:checked ~ .wrap #u2,#t-u3:checked ~ .wrap #u3,#t-u4:checked ~ .wrap #u4,#t-u5:checked ~ .wrap #u5,#t-u6:checked ~ .wrap #u6,#t-tools:checked ~ .wrap #tools,#t-quiz:checked ~ .wrap #quiz{display:block}
 .card{background:#fff;border-radius:20px;padding:20px;margin-bottom:16px;box-shadow:0 4px 15px rgba(0,0,0,.05)}
 .card h2{margin-top:0;color:#7c3aed}
-.lesson{border:1px solid #e5e7eb;border-radius:16px;padding:18px;margin-bottom:16px}
+.lesson{border:1px solid #e5e7eb;border-radius:16px;padding:15px;margin-bottom:12px}
 .rule{background:#fef3c7;border-right:4px solid #f59e0b;padding:12px;border-radius:10px;font-weight:700}
 .ex{background:#ecfdf5;border-right:4px solid #10b981;padding:12px;border-radius:10px;margin-top:10px}
 .try{background:#eef2ff;padding:12px;border-radius:10px;margin-top:10px}
-.warn{background:#fef2f2;border-right:4px solid #ef4444;padding:12px;border-radius:10px;margin-top:10px}
 input[type=number],select{width:100%;padding:13px;border:1px solid #e5e7eb;border-radius:12px;margin:6px 0;font-size:16px}
 .btn{width:100%;background:#111827;color:#fff;border:0;padding:14px;border-radius:14px;font-weight:900;font-size:17px;cursor:pointer;display:block;text-align:center}
 .btn2{background:#7c3aed}
@@ -44,8 +43,8 @@ input[type=number],select{width:100%;padding:13px;border:1px solid #e5e7eb;borde
 </head>
 <body>
 <div id="welcome"><div class="wbox"><h1>🧮 Math Master</h1><p>أهلاً فيك في موقع الرياضيات<br>اكتب اسمك عشان نرحب فيك باسمك</p><input id="nameInput" type="text" placeholder="اكتب اسمك هون... مثلاً محمد"><button class="wbtn" type="button" onclick="enterSite()">ادخل الموقع 🚀</button><p style="font-size:13px">اسمك بيضل محفوظ عندك، وما بنشوفه حدا</p></div></div>
-<div class="hero"><h1>🧮 Math Master</h1><div id="helloName">مرحبا فيك 👋</div><p>رياضيات الصف العاشر - شرح موسع جداً - بنفس ترتيب كتاب الوزارة</p><p>✨ إعداد محمد الأسطل | غزة</p></div>
-<div class="stats"><div class="stat"><b>6</b>وحدات</div><div class="stat"><b>28</b>درس موسع</div><div class="stat"><b>20</b>سؤال</div></div>
+<div class="hero"><h1>🧮 Math Master</h1><div id="helloName">مرحبا فيك 👋</div><p>رياضيات الصف العاشر - بنفس ترتيب كتاب الوزارة بالزبط</p><p>✨ إعداد محمد الأسطل | غزة</p></div>
+<div class="stats"><div class="stat"><b>6</b>وحدات</div><div class="stat"><b>28</b>درس</div><div class="stat"><b>12</b>سؤال</div></div>
 <input type="radio" class="tab" name="tab" id="t-home" checked>
 <input type="radio" class="tab" name="tab" id="t-u1">
 <input type="radio" class="tab" name="tab" id="t-u2">
@@ -68,53 +67,53 @@ input[type=number],select{width:100%;padding:13px;border:1px solid #e5e7eb;borde
 </div>
 <div class="wrap">
 <div id="home" class="page">
-<div class="card"><h2 id="homeHello">أهلاً فيك 👋</h2><p>الموقع مرتب زي كتاب الوزارة بالزبط، من الوحدة 1 للوحدة 6. كل درس فيه شرح موسع + قاعدة + مثال محلول + جرب بنفسك.</p><div class="progress"><div id="bar"></div></div><p id="progTxt">تقدمك: 0%</p><button class="btn" type="button" onclick="changeName()">تغيير الاسم ✏️</button></div>
+<div class="card"><h2 id="homeHello">أهلاً فيك 👋</h2><p>الموقع مرتب زي كتاب الوزارة بالزبط، من الوحدة 1 للوحدة 6. كل درس فيه شرح + قاعدة + مثال محلول + جرب بنفسك.</p><div class="progress"><div id="bar"></div></div><p id="progTxt">تقدمك: 0%</p><button class="btn" type="button" onclick="changeName()">تغيير الاسم ✏️</button></div>
 <div class="card"><h2>ترتيب الكتاب 🔥</h2><p><span class="chip">1 المنطق الرياضي</span><span class="chip">2 الاقترانات ورسومها</span><span class="chip">3 الدائرة</span><span class="chip">4 الاقترانات المثلثية</span><span class="chip">5 المصفوفات</span><span class="chip">6 طرق العد وذات الحدين</span></p><label for="t-u1" class="btn btn2">ابدأ من الوحدة الأولى 🚀</label></div>
 </div>
-<div id="u1" class="page"><div class="card"><h2>الوحدة 1: المنطق الرياضي - شرح موسع</h2>
-<div class="lesson"><h3>الدرس 1: العبارة الرياضية ونفيها</h3><p><b>الشرح:</b> العبارة الرياضية جملة إما صح أو خطأ. نفيها بعكس قيمتها. بنرمز للعبارة بـ (ع) ونفيها بـ (~ع)</p><div class="rule">ع صح ← ~ع خطأ | ع خطأ ← ~ع صح | نفي (أكبر من) = (ليس أكبر من)</div><div class="ex"><b>مثال 1:</b> ع: 2+2=4 (صح) - نفيها: 2+2 لا يساوي 4 (خطأ)<br><b>مثال 2:</b> ع: 7 عدد زوجي (خطأ) - نفيها: 7 ليس عدد زوجي (صح)<br><b>مثال 3:</b> ع: كل الطلاب حاضرون - نفيها الصح: بعض الطلاب غائبون، مش كلهم غائبون</div><div class="warn"><b>⛔ انتبه:</b> نفي (كل) هو (بعض) مش (الكل عكس). ونفي (يوجد) هو (لا يوجد).</div><div class="try"><b>جرب:</b> نفي 5 أكبر من 3 = ؟ <b>الجواب:</b> 5 ليس أكبر من 3</div></div>
-<div class="lesson"><h3>الدرس 2: جداول الصواب وأدوات الربط</h3><div class="rule">و (∧): صح فقط اذا الاثنين صح | أو (∨): خطأ فقط اذا الاثنين خطأ</div><div class="ex"><b>مثال:</b> ع صح و ق صح = صح - ع صح و ق خطأ = خطأ - ع خطأ أو ق صح = صح</div></div>
+<div id="u1" class="page"><div class="card"><h2>الوحدة 1: المنطق الرياضي</h2>
+<div class="lesson"><h3>الدرس 1: العبارة الرياضية ونفيها</h3><p><b>الشرح:</b> العبارة الرياضية جملة إما صح أو خطأ. نفيها بعكس قيمتها.</p><div class="rule">ع صح ← ~ع خطأ | ع خطأ ← ~ع صح</div><div class="ex"><b>مثال:</b> ع: 2+2=4 (صح) - نفيها: 2+2 لا يساوي 4 (خطأ)</div><div class="try"><b>جرب:</b> نفي 5 أكبر من 3 = ؟ <b>الجواب:</b> 5 ليس أكبر من 3</div></div>
+<div class="lesson"><h3>الدرس 2: جداول الصواب وأدوات الربط</h3><div class="rule">و (∧): صح فقط اذا الاثنين صح | أو (∨): خطأ فقط اذا الاثنين خطأ</div><div class="ex"><b>مثال:</b> ع صح و ق صح = صح - ع صح و ق خطأ = خطأ</div></div>
 <div class="lesson"><h3>الدرس 3: أدوات الربط الشرطية</h3><p>اذا ... فإن ... (→) خطأ فقط اذا المقدم صح والتالي خطأ. اذا وفقط اذا (↔) صح اذا الاثنين زي بعض.</p><div class="ex"><b>مثال:</b> اذا نجحت فسأحتفل - خطأ بس اذا نجحت وما احتفلت</div></div>
 <div class="lesson"><h3>الدرس 4: العبارات المتكافئة</h3><div class="rule">~(ع∧ق) تكافئ ~ع ∨ ~ق | ~(ع∨ق) تكافئ ~ع ∧ ~ق</div><div class="ex"><b>مثال:</b> نفي (نجحت و احتفلت) = ما نجحت أو ما احتفلت</div></div>
 <button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u2" class="page"><div class="card"><h2>الوحدة 2: الاقترانات ورسومها - شرح موسع</h2>
-<div class="lesson"><h3>الدرس 1: الانسحاب</h3><p><b>الشرح:</b> بننقل الشكل كله بدون ما نغير شكله. انسحاب (س+أ ، ص+ب): أ يمين/يسار، ب فوق/تحت.</p><div class="rule">انسحاب (س+أ ، ص+ب)</div><div class="ex"><b>مثال 1:</b> (2,5) انسحاب (+3,-2) تصير (5,3)<br><b>مثال 2:</b> (0,0) انسحاب (-2,+4) تصير (-2,4)<br><b>مثال 3:</b> ق(س)=س²، انسحاب 2 يمين و 1 فوق تصير (س-2)²+1</div><div class="warn"><b>⛔ انتبه:</b> انسحاب يمين بـ 2 معناه (س-2) مش (س+2) جوا القوس.</div></div>
+<div id="u2" class="page"><div class="card"><h2>الوحدة 2: الاقترانات ورسومها</h2>
+<div class="lesson"><h3>الدرس 1: الانسحاب</h3><div class="rule">انسحاب (س+أ ، ص+ب)</div><div class="ex"><b>مثال:</b> (2,5) انسحاب (+3,-2) تصير (5,3)</div></div>
 <div class="lesson"><h3>الدرس 2: الانعكاس</h3><div class="rule">سينات: (س،ص) تصير (س،-ص) | صادات: (س،ص) تصير (-س،ص)</div><div class="ex"><b>مثال:</b> (4,3) - سينات: (4,-3) - صادات: (-4,3)</div></div>
 <div class="lesson"><h3>الدرس 3: إشارة الاقتران</h3><p>بنحل ق(س)=0 وبنفحص. مثال ق(س)=س-2 صفره 2، قبل 2 سالب، بعد 2 موجب.</p></div>
-<div class="lesson"><h3>الدرس 4: حل المتباينات</h3><p>زي المعادلة بس اذا ضربنا أو قسمنا على سالب بنعكس الإشارة.</p><div class="ex"><b>مثال:</b> 2س+1 أكبر من 5 - س أكبر من 2 | -3س أصغر من 6 - س أكبر من -2 (عكسنا)</div></div>
+<div class="lesson"><h3>الدرس 4: حل المتباينات</h3><p>زي المعادلة بس اذا ضربنا أو قسمنا على سالب بنعكس الإشارة.</p><div class="ex"><b>مثال:</b> 2س+1 أكبر من 5 - س أكبر من 2</div></div>
 <div class="lesson"><h3>الدرس 5: متعددة القاعدة</h3><div class="ex"><b>مثال:</b> ق(س)=س+1 اذا س أصغر من 0، و 2س اذا س أكبر أو يساوي 0 - ق(-1)=0 ، ق(2)=4</div></div>
-<div class="lesson"><h3>الدرس 6: القيمة المطلقة</h3><div class="rule">|س| = س اذا س موجب، -س اذا س سالب. رسمه V</div><div class="ex"><b>مثال:</b> |-5|=5 ، |3|=3 ، |س|=3 ← س=3 أو -3</div></div>
-<div class="lesson"><h3>الدرس 7: أكبر عدد صحيح</h3><div class="ex"><b>مثال:</b> [2.7]=2 ، [-1.2]=-2 ، [5]=5 ، [3.99]=3</div><div class="warn"><b>⛔ انتبه:</b> [-1.2] = -2 مش -1، لأننا بننزل لتحت.</div></div>
-<div class="lesson"><h3>الدرس 8: الأسي</h3><p>ق(س)=أ^س، يمر بـ (0,1). اذا أ أكبر من 1 بيزيد.</p><div class="ex"><b>مثال:</b> 2^س: ق(0)=1 ، ق(1)=2 ، ق(2)=4 | حل 2^س=16 ← س=4</div></div>
-<div class="lesson"><h3>الدرس 9: اللوغاريتمي</h3><p>عكس الأسي. يمر بـ (1,0)</p><div class="ex"><b>مثال:</b> لو 100 للأساس 10 = 2 لأن 10²=100 | لو 8 للأساس 2 = 3</div></div>
+<div class="lesson"><h3>الدرس 6: القيمة المطلقة</h3><div class="rule">|س| = س اذا س موجب، -س اذا س سالب. رسمه V</div><div class="ex"><b>مثال:</b> |-5|=5 ، |3|=3</div></div>
+<div class="lesson"><h3>الدرس 7: أكبر عدد صحيح</h3><div class="ex"><b>مثال:</b> [2.7]=2 ، [-1.2]=-2 ، [5]=5</div></div>
+<div class="lesson"><h3>الدرس 8: الأسي</h3><p>ق(س)=أ^س، يمر بـ (0,1).</p><div class="ex"><b>مثال:</b> 2^س: ق(0)=1 ، ق(1)=2 ، ق(2)=4</div></div>
+<div class="lesson"><h3>الدرس 9: اللوغاريتمي</h3><p>عكس الأسي. يمر بـ (1,0)</p><div class="ex"><b>مثال:</b> لو 100 للأساس 10 = 2 لأن 10²=100</div></div>
 <button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u3" class="page"><div class="card"><h2>الوحدة 3: الدائرة - شرح موسع</h2>
-<div class="lesson"><h3>الدرس 1: الدائرة</h3><p>كل النقاط اللي بعدها عن المركز ثابت = نصف القطر.</p><div class="rule">(س-أ)² + (ص-ب)² = نق²</div><div class="ex"><b>مثال:</b> مركز (0,0) ونق=5: س²+ص²=25 | مركز (2,1) ونق=3: (س-2)²+(ص-1)²=9</div><div class="warn"><b>⛔ انتبه:</b> في المعادلة المركز بعكس الإشارة. (س-2) معناه المركز 2 مش -2.</div></div>
-<div class="lesson"><h3>الدرس 2: الزوايا المركزية والمحيطية</h3><div class="rule">المركزية = القوس | المحيطية = نص المركزية على نفس القوس</div><div class="ex"><b>مثال:</b> مركزية 80، المحيطية = 40 | محيطية على قطر = 90 دايماً</div></div>
-<div class="lesson"><h3>الدرس 3: الشكل الرباعي الدائري</h3><div class="rule">كل زاويتين متقابلتين مجموعهم 180</div><div class="ex"><b>مثال:</b> زاوية 70، المقابلة = 110 | المستطيل والمربع رباعيات دائرية لأن زواياهم 90</div></div>
+<div id="u3" class="page"><div class="card"><h2>الوحدة 3: الدائرة</h2>
+<div class="lesson"><h3>الدرس 1: الدائرة</h3><div class="rule">(س-أ)² + (ص-ب)² = نق²</div><div class="ex"><b>مثال:</b> مركز (0,0) ونق=5: س²+ص²=25</div></div>
+<div class="lesson"><h3>الدرس 2: الزوايا المركزية والمحيطية</h3><div class="rule">المركزية = القوس | المحيطية = نص المركزية على نفس القوس</div><div class="ex"><b>مثال:</b> مركزية 80، المحيطية = 40</div></div>
+<div class="lesson"><h3>الدرس 3: الشكل الرباعي الدائري</h3><div class="rule">كل زاويتين متقابلتين مجموعهم 180</div><div class="ex"><b>مثال:</b> زاوية 70، المقابلة = 110</div></div>
 <button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u4" class="page"><div class="card"><h2>الوحدة 4: الاقترانات المثلثية - شرح موسع</h2>
-<div class="lesson"><h3>الدرس 1: الزاوية في الوضع القياسي</h3><p>رأسها نقطة الأصل، ضلعها الابتدائي محور السينات الموجب. عكس عقارب الساعة = موجب، مع عقارب الساعة = سالب.</p></div>
-<div class="lesson"><h3>الدرس 2: قياس الزوايا</h3><div class="rule">180° = π راديان | 90° = π/2 | 60° = π/3 | 45° = π/4 | 30° = π/6</div><div class="ex"><b>مثال:</b> 60° = π/3 راديان | π/2 راديان = 90°</div></div>
-<div class="lesson"><h3>الدرس 3: الاقترانات المثلثية</h3><div class="rule">جا=مقابل/وتر | جتا=مجاور/وتر | ظا=مقابل/مجاور</div><div class="ex"><b>مثال:</b> مقابل=3 مجاور=4 وتر=5 - جا=3/5 ، جتا=4/5 ، ظا=3/4<br>جا30=1/2 ، جا45=√2/2 ، جا60=√3/2 | جتا30=√3/2 ، جتا60=1/2 | ظا45=1</div></div>
-<div class="lesson"><h3>الدرس 4: تمثيلها بيانياً</h3><p>جا وجتا موجة بين -1 و 1، دورتهم 360 درجة. ظا دورته 180.</p><div class="ex"><b>مثال:</b> جا 0=0 ، جا 90=1 ، جا 180=0 ، جا 270=-1</div></div>
-<div class="lesson"><h3>الدرس 5: المتطابقات والمعادلات</h3><div class="rule">جا²+جتا²=1 | ظا=جا/جتا</div><div class="ex"><b>مثال:</b> جا=3/5 فإن جتا=4/5 | حل جا س=1/2 فإن س=30 أو 150</div></div>
+<div id="u4" class="page"><div class="card"><h2>الوحدة 4: الاقترانات المثلثية</h2>
+<div class="lesson"><h3>الدرس 1: الزاوية في الوضع القياسي</h3><p>رأسها نقطة الأصل، ضلعها الابتدائي محور السينات الموجب.</p></div>
+<div class="lesson"><h3>الدرس 2: قياس الزوايا</h3><div class="rule">180 درجة = π راديان | 90 = π/2 | 60 = π/3</div></div>
+<div class="lesson"><h3>الدرس 3: الاقترانات المثلثية</h3><div class="rule">جا=مقابل/وتر | جتا=مجاور/وتر | ظا=مقابل/مجاور</div><div class="ex"><b>مثال:</b> مقابل=3 مجاور=4 وتر=5 - جا=3/5 ، جتا=4/5 ، ظا=3/4 - جا30=1/2 ، جا60=√3/2</div></div>
+<div class="lesson"><h3>الدرس 4: تمثيلها بيانياً</h3><p>جا وجتا موجة بين -1 و 1، دورتهم 360 درجة. ظا دورته 180.</p></div>
+<div class="lesson"><h3>الدرس 5: المتطابقات والمعادلات</h3><div class="rule">جا²+جتا²=1 | ظا=جا/جتا</div><div class="ex"><b>مثال:</b> جا=3/5 فإن جتا=4/5 - حل جا س=1/2 فإن س=30 أو 150</div></div>
 <button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u5" class="page"><div class="card"><h2>الوحدة 5: المصفوفات - شرح موسع</h2>
-<div class="lesson"><h3>الدرس 1: المصفوفة</h3><p>جدول أرقام بصفوف وأعمدة. رتبة 2×2 يعني صفين وعمودين. مصفوفة الوحدة [1 0 / 0 1] زي رقم 1 في الضرب.</p></div>
-<div class="lesson"><h3>الدرس 2: العمليات على المصفوفات</h3><div class="rule">الجمع: كل عنصر مع اللي بنفس مكانه، ولازم نفس الرتبة | الضرب في عدد: كل عنصر × العدد</div><div class="ex"><b>مثال:</b> [1 2]+[5 6]=[6 8] - [3 4]+[7 8]=[10 12] | 2×[1 2]=[2 4]</div></div>
-<div class="lesson"><h3>الدرس 3: ضرب المصفوفات</h3><div class="rule">صف × عمود: الأول×الأول + الثاني×الثاني</div><div class="ex"><b>مثال:</b> [1 2]×[5]=[19] لأن 1×5+2×7=19 - [3 4]×[7]=[43]</div><div class="warn"><b>⛔ انتبه:</b> الضرب مش عنصر × عنصر زي الجمع، هو صف × عمود.</div></div>
+<div id="u5" class="page"><div class="card"><h2>الوحدة 5: المصفوفات</h2>
+<div class="lesson"><h3>الدرس 1: المصفوفة</h3><p>جدول أرقام بصفوف وأعمدة. رتبة 2×2 يعني صفين وعمودين.</p></div>
+<div class="lesson"><h3>الدرس 2: العمليات على المصفوفات</h3><div class="rule">الجمع: كل عنصر مع اللي بنفس مكانه، ولازم نفس الرتبة</div><div class="ex"><b>مثال:</b> [1 2]+[5 6]=[6 8] - [3 4]+[7 8]=[10 12]</div></div>
+<div class="lesson"><h3>الدرس 3: ضرب المصفوفات</h3><div class="rule">صف × عمود</div><div class="ex"><b>مثال:</b> [1 2]×[5]=[19] لأن 1×5+2×7=19 - [3 4]×[7]=[43]</div></div>
 <div class="lesson"><h3>الدرس 4: النظير الضربي رتبة 2</h3><div class="rule">[a b / c d] نظيرها = 1/(أد-ب ج) × [d -b / -c a]، ولازم المحدد مش صفر</div><div class="ex"><b>مثال:</b> [2 1 / 3 4] محددها=5، نظيرها=1/5 × [4 -1 / -3 2]</div></div>
 <div class="lesson"><h3>الدرس 5: كريمر</h3><div class="rule">س = محدد س ÷ محدد المعاملات، ص = محدد ص ÷ محدد المعاملات</div><div class="ex"><b>مثال:</b> 2س+ص=5 ، س+ص=3 - س=2 ، ص=1</div></div>
 <button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
-<div id="u6" class="page"><div class="card"><h2>الوحدة 6: طرق العد وذات الحدين - شرح موسع</h2>
-<div class="lesson"><h3>الدرس 1: مبدأ العد</h3><div class="rule">عدد الطرق = اضرب الاختيارات</div><div class="ex"><b>مثال:</b> 3 قمصان × 2 بنطلون = 6 | عدد من رقمين من 1,2,3 مع تكرار = 3×3=9 | بدون تكرار = 3×2=6</div></div>
-<div class="lesson"><h3>الدرس 2: التباديل</h3><div class="rule">الترتيب مهم ← تباديل | ل(ن،ر) = ن×(ن-1)×... (ر أعداد)</div><div class="ex"><b>مثال:</b> ترتيب 3 من 5 = 5×4×3=60 | رئيس ونائب من 6 = 6×5=30</div></div>
-<div class="lesson"><h3>الدرس 3: التوافيق</h3><div class="rule">الترتيب مش مهم ← توافيق | ق(ن،ر) = ل(ن،ر) ÷ ر!</div><div class="ex"><b>مثال:</b> اختيار 2 من 4 = 6 | اختيار 3 من 5 = 10</div><div class="warn"><b>⛔ انتبه:</b> أول سؤال في أي مسألة عد: الترتيب مهم ولا لا؟ اذا مهم تباديل، اذا مش مهم توافيق.</div></div>
-<div class="lesson"><h3>الدرس 4: ذات الحدين</h3><div class="rule">(أ+ب)²=أ²+2أب+ب² | (أ-ب)²=أ²-2أب+ب²</div><div class="ex"><b>مثال:</b> (س+2)²=س²+4س+4 | (س-3)²=س²-6س+9</div><div class="warn"><b>⛔ انتبه:</b> (أ+ب)² مش = أ²+ب²، لازم الحد الوسط 2أب.</div></div>
+<div id="u6" class="page"><div class="card"><h2>الوحدة 6: طرق العد وذات الحدين</h2>
+<div class="lesson"><h3>الدرس 1: مبدأ العد</h3><div class="rule">عدد الطرق = اضرب الاختيارات</div><div class="ex"><b>مثال:</b> 3 قمصان × 2 بنطلون = 6</div></div>
+<div class="lesson"><h3>الدرس 2: التباديل</h3><div class="rule">الترتيب مهم. ل(ن،ر)=ن! ÷ (ن-ر)!</div><div class="ex"><b>مثال:</b> ترتيب 3 من 5 = 5×4×3=60</div></div>
+<div class="lesson"><h3>الدرس 3: التوافيق</h3><div class="rule">الترتيب مش مهم. ق(ن،ر)=ن! ÷ (ر!×(ن-ر)!)</div><div class="ex"><b>مثال:</b> اختيار 2 من 4 = 6</div></div>
+<div class="lesson"><h3>الدرس 4: ذات الحدين</h3><div class="rule">(أ+ب)²=أ²+2أب+ب²</div><div class="ex"><b>مثال:</b> (س+2)²=س²+4س+4</div></div>
 <button class="btn" type="button" onclick="done()">✔️ خلصت الوحدة</button></div></div>
 <div id="tools" class="page"><div class="card"><h2>🛠️ تجريبي - جرب بنفسك</h2><h3>1- آلة التحويلات</h3><input id="x" type="number" placeholder="س مثل 2"><input id="y" type="number" placeholder="ص مثل 5"><select id="type"><option value="tx">انسحاب +3, -2</option><option value="rx">انعكاس سينات</option><option value="ry">انعكاس صادات</option></select><button class="btn btn2" type="button" onclick="calc()">احسب ✨</button><p id="res" style="font-weight:800"></p><h3>2- حل معادلة أ س + ب = 0</h3><input id="a" type="number" placeholder="أ"><input id="b" type="number" placeholder="ب"><button class="btn btn2" type="button" onclick="solve()">حل 🔍</button><p id="res2" style="font-weight:800"></p><h3>3- محدد مصفوفة 2×2</h3><input id="m1" type="number" placeholder="a"><input id="m2" type="number" placeholder="b"><input id="m3" type="number" placeholder="c"><input id="m4" type="number" placeholder="d"><button class="btn btn2" type="button" onclick="det()">احسب المحدد</button><p id="res3" style="font-weight:800"></p></div></div>
-<div id="quiz" class="page"><div class="card"><h2>🏆 اختبار - 20 سؤال</h2><div id="qbox"></div><button class="btn btn2" type="button" onclick="checkQuiz()">اعرف نتيجتك 🏆</button><p id="score" style="font-weight:900;font-size:20px"></p><p id="review" style="white-space:pre-line"></p></div></div>
+<div id="quiz" class="page"><div class="card"><h2>🏆 اختبار - 12 سؤال</h2><div id="qbox"></div><button class="btn btn2" type="button" onclick="checkQuiz()">اعرف نتيجتك 🏆</button><p id="score" style="font-weight:900;font-size:20px"></p><p id="review" style="white-space:pre-line"></p></div></div>
 </div>
 <p style="text-align:center;opacity:.6">Math Master © محمد الأسطل - 2026</p>
 <script>
@@ -130,10 +129,10 @@ function done(){prog=Math.min(100,prog+17);var b=document.getElementById('bar');
 function calc(){var x=Number(document.getElementById('x').value);var y=Number(document.getElementById('y').value);var t=document.getElementById('type').value;var r='';if(t=='tx')r='('+(x+3)+', '+(y-2)+') - شرح: '+x+'+3='+(x+3)+' و '+y+'-2='+(y-2);if(t=='rx')r='('+x+', '+(-y)+') - عكسنا ص';if(t=='ry')r='('+(-x)+', '+y+') - عكسنا س';document.getElementById('res').innerText='النقطة الجديدة: '+r;}
 function solve(){var a=Number(document.getElementById('a').value);var b=Number(document.getElementById('b').value);if(!a){document.getElementById('res2').innerText='أ لازم مش صفر';return;}document.getElementById('res2').innerText='س = '+(-b)+'/'+a+' = '+(-b/a);}
 function det(){var a=Number(document.getElementById('m1').value);var b=Number(document.getElementById('m2').value);var c=Number(document.getElementById('m3').value);var d=Number(document.getElementById('m4').value);document.getElementById('res3').innerText='المحدد = '+a+'×'+d+' - '+b+'×'+c+' = '+(a_d-b*c);}
-var qs=[["نفي العبارة (2+2=4) هو ؟","2+2 لا يساوي 4","2+2=5","2+2=4"],["ع صح و ق خطأ، ع∧ق = ؟","خطأ","صح","نص"],["ع خطأ و ق خطأ، ع∨ق = ؟","خطأ","صح","نص"],["ع صح و ق خطأ، ع→ق = ؟","خطأ","صح","نص"],["انسحاب (2,5) +3,-2 = ؟","(5,3)","(2,3)","(5,5)"],["انعكاس (4,3) سينات = ؟","(4,-3)","(-4,3)","(4,3)"],["[2.7] = ؟","2","3","2.7"],["| -5 | = ؟","5","-5","0"],["الدائرة مركز (0,0) نق 5 معادلتها ؟","س²+ص²=25","س+ص=5","س²+ص²=5"],["مركزية 80، المحيطية على نفس القوس ؟","40","80","160"],["زاوية 70 في رباعي دائري، المقابلة ؟","110","70","180"],["جا 30 = ؟","1/2","1","√3/2"],["جا²+جتا² = ؟","1","0","2"],["ظا 45 = ؟","1","0","√3"],["محدد [2 1 / 3 4] = ؟","5","8","6"],["النظير الضربي موجود اذا المحدد ؟","مش صفر","صفر","1"],["تباديل 5,3 = ؟","60","15","10"],["توافيق اختيار 2 من 4 = ؟","6","12","4"],["(س+2)² = ؟","س²+4س+4","س²+4","س²+2س+4"],["-2س أكبر من 8، س = ؟","س أصغر من -4","س أكبر من -4","س أكبر من 4"]];
+var qs=[["نفي العبارة (2+2=4) هو ؟","2+2 لا يساوي 4","2+2=5","2+2=4"],["انسحاب (2,5) +3,-2 = ؟","(5,3)","(2,3)","(5,5)"],["[2.7] = ؟","2","3","2.7"],["الدائرة مركز (0,0) نق 5 معادلتها ؟","س²+ص²=25","س+ص=5","س²+ص²=5"],["مركزية 80، المحيطية على نفس القوس ؟","40","80","160"],["جا 30 = ؟","1/2","1","√3/2"],["جا²+جتا² = ؟","1","0","2"],["محدد [2 1 / 3 4] = ؟","5","8","6"],["النظير الضربي موجود اذا المحدد ؟","مش صفر","صفر","1"],["تباديل 5,3 = ؟","60","15","10"],["توافيق اختيار 2 من 4 = ؟","6","12","4"],["(س+2)² = ؟","س²+4س+4","س²+4","س²+2س+4"]];
 var qb=document.getElementById('qbox');
 for(var q=0;q<qs.length;q++){var html='<div style="margin-bottom:14px"><b>'+(q+1)+'- '+qs[q][0]+'</b><br>';html+='<label style="display:block"><input type="radio" name="q'+q+'" value="1"> '+qs[q][1]+'</label>';html+='<label style="display:block"><input type="radio" name="q'+q+'" value="0"> '+qs[q][2]+'</label>';html+='<label style="display:block"><input type="radio" name="q'+q+'" value="0"> '+qs[q][3]+'</label></div>';qb.innerHTML+=html;}
-function checkQuiz(){var s=0;var rev='';for(var i=0;i<qs.length;i++){var v=document.querySelector('input[name="q'+i+'"]:checked');if(v&&v.value=='1'){s++;}else{rev+='سؤال '+(i+1)+': الجواب الصح '+qs[i][1]+'\n';}}document.getElementById('score').innerText='نتيجتك '+s+'/20 '+(s>=17?'ممتاز هبل 🔥🔥🔥':s>=10?'كويس كمل 💪':'ارجع راجع الشرح الموسع 👆');document.getElementById('review').innerText=rev;}
+function checkQuiz(){var s=0;var rev='';for(var i=0;i<qs.length;i++){var v=document.querySelector('input[name="q'+i+'"]:checked');if(v&&v.value=='1'){s++;}else{rev+='سؤال '+(i+1)+': الجواب الصح '+qs[i][1]+'\n';}}document.getElementById('score').innerText='نتيجتك '+s+'/12 '+(s>=10?'ممتاز 🔥🔥':s>=6?'كويس كمل 💪':'ارجع راجع الشرح 👆');document.getElementById('review').innerText=rev;}
 </script>
 </body>
 </html>
